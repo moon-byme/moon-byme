@@ -2,14 +2,13 @@
 
 ![Colagem moon-byme em cereja e creme, com retrato, ressonâncias e pôster de ciência](assets/collage.jpg)
 
-## Petble + Pediatric BCI
+![Petble + Pediatric BCI, projeto de pesquisa em interação acessível. Shibi descansando no tapete em uma captura do Unity.](assets/petble-editorial.jpg)
 
-Pesquisa em Ciência da Computação sobre interação acessível para crianças com paralisia cerebral, com Shibi como agente virtual.
+<details>
+<summary>Ver Shibi em movimento e conhecer a pesquisa</summary>
 
-<img src="assets/shibi-rest.gif" width="740" alt="Demonstração em Unity de Shibi se acomodando para descansar no tapete">
+![Shibi se acomodando no tapete durante o teste no Unity](assets/shibi-rest.gif)
 
-**Petble · Unity** — Transição de Shibi para o repouso em uma captura do protótipo. A interação por permanência é testada com mouse.
+Petble explora interações acessíveis para crianças com paralisia cerebral. O rastreamento de braço por webcam está em um protótipo separado. A integração com Unity e EEG é futura.
 
-<img src="assets/pediatric-bci-tracking.svg" width="240" alt="Esquema de rastreamento por webcam, com pontos no ombro, cotovelo e punho">
-
-**Pediatric BCI · Python** — Protótipo separado de rastreamento de movimentos do braço por webcam. A integração com Unity e EEG está prevista para etapas futuras.
+</details>
