@@ -1,6 +1,6 @@
 [![Calendário de atividade no GitHub nos últimos 12 meses](assets/contributions.svg)](https://github.com/moon-byme?tab=overview)
 
-[Ver a colagem aprovada](https://chatgpt.com/library?file_id=libfile_e6d1cf5243e48191a5fba66b7aee445b&account_id=personal)
+![Colagem moon-byme em cereja e creme, com retrato, ressonâncias e pôster de ciência](assets/collage.jpg)
 
 ## Projetos em destaque
 
