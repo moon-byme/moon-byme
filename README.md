@@ -2,15 +2,19 @@
 
 ![Colagem moon-byme em cereja e creme, com retrato, ressonâncias e pôster de ciência](assets/collage.jpg)
 
-![Petble + Pediatric BCI, com Shibi em pixel art dando um latido animado](assets/shibi-bark-quick.gif)
+![Petble + Pediatric BCI research project, with an animated pixel-art Shiba Inu](assets/petble-research.png)
+
+## Petble + Pediatric BCI
+
+Petble is a research prototype that explores how playful, accessible interfaces could support upper-limb neurohabilitation research for young children with unilateral cerebral palsy. In Unity, a virtual Shiba Inu uses pictograms to invite the child to interact. A configurable target lets the child respond by holding the cursor over it for a short time, with visual feedback as the selection progresses.
+
+The current Unity prototype uses mouse input for technical testing. A separate Python prototype explores webcam-based arm tracking. Integration between the two prototypes and the use of EEG remain future research goals.
 
 <details>
-<summary>Ver Shibi em movimento e conhecer a pesquisa</summary>
+<summary>Watch the Unity prototype</summary>
 
-![Shibi se acomodando no tapete durante o teste no Unity](assets/shibi-rest.gif)
+![A Shiba Inu settling onto a rug in the Unity prototype](assets/shibi-rest.gif)
 
-Petble explora interações acessíveis para crianças com paralisia cerebral. O rastreamento de braço por webcam está em um protótipo separado. A integração com Unity e EEG é futura.
-
-Referência do sprite: padrão de **fujiko**, feito no BeadPatternLab.
+Pixel-art reference: pattern by **fujiko**, created with BeadPatternLab.
 
 </details>
