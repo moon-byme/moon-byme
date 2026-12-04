@@ -1,0 +1,31 @@
+name: Update contribution filmstrip
+on:
+  push:
+    paths:
+      - '.github/workflows/contributions.yml'
+      - 'scripts/render_contributions.py'
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: contribution-filmstrip
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/render_contributions.py
+      - name: Publish calendar when changed
+        run: |
+          git add assets/contributions.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution filmstrip"
+          git pull --rebase
+          git push
