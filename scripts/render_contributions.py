@@ -17,19 +17,17 @@ class Calendar(HTMLParser):
             self.levels[date.fromisoformat(day)] = int(level)
 
 
-end = date.today()
-try:
-    start = end.replace(year=end.year - 1) + timedelta(days=1)
-except ValueError:
-    start = date(end.year - 1, 3, 1)
 request = Request(
-    f"https://github.com/users/moon-byme/contributions?from={start}&to={end}",
+    "https://github.com/users/moon-byme/contributions",
     headers={"User-Agent": "moon-byme profile calendar"},
 )
 calendar = Calendar()
 with urlopen(request, timeout=30) as response:
     calendar.feed(response.read().decode("utf-8"))
 
+if len(calendar.levels) < 350:
+    raise RuntimeError(f"Only {len(calendar.levels)} calendar cells returned")
+start, end = min(calendar.levels), max(calendar.levels)
 days = (end - start).days + 1
 if any(start + timedelta(days=index) not in calendar.levels for index in range(days)):
     raise RuntimeError("GitHub did not return every date in the requested interval")
