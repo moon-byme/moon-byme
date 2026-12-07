@@ -382,5 +382,6 @@
 <rect x="886.6" y="98" width="13" height="12" rx="2" fill="#70203b"/>
 <rect x="886.6" y="113" width="13" height="12" rx="2" fill="#f2c3af"/>
 <rect x="886.6" y="128" width="13" height="12" rx="2" fill="#3d1c2c"/>
-<rect x="903.2" y="38" width="13" height="12" rx="2" fill="#3d1c2c"/>
+<rect x="903.2" y="38" width="13" height="12" rx="2" fill="#70203b"/>
+<rect x="903.2" y="53" width="13" height="12" rx="2" fill="#70203b"/>
 </svg>
